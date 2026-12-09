@@ -1,0 +1,15 @@
+#!/bin/sh /etc/rc.common
+START=99
+STOP=10
+
+start() {
+	start-stop-daemon -S -b -m -p /var/run/wr6500-wifiheal.pid \
+		-x /bin/sh -- /usr/sbin/wr6500-wifiheal
+}
+
+stop() {
+	if [ -f /var/run/wr6500-wifiheal.pid ]; then
+		start-stop-daemon -K -p /var/run/wr6500-wifiheal.pid 2>/dev/null
+		rm -f /var/run/wr6500-wifiheal.pid
+	fi
+}

@@ -14,6 +14,7 @@ This repository is a small, reviewable source catalog for the **Cudy WR6500 EU1.
 ## Contents
 
 - [WR6500 R89 article (Russian)](docs/wr6500-r89-article.ru.md) — December bench results, published sources, and remaining upstream work.
+- [December source release](docs/december-source-release.md) — archive scope, build references, and the board-specific runtime scripts.
 - `patches/0001-bcm6766-spinand-f50l1g41lc-4.19.patch` — vendor Linux 4.19 SPI-NAND ID patch.
 - `patches/0002-bcm-pktfwd-wlan-glue-4.19.patch` — local pktfwd changes used by the glue module.
 - `patches/host/010` through `019` — build-host compatibility fixes for automake, libtool, yacc, and OpenSSL 3; they do not change the target device.

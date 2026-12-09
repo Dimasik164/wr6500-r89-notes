@@ -25,6 +25,8 @@ On the laboratory unit, the matching stock authentication daemon reported a comp
 
 This is not evidence for WPA3, MLO, 6 GHz, roaming, throughput, long-run stability, or operation with a different stock radio build.
 
+On the December test unit, clients could see the 5 GHz network at 80 MHz but did not complete WPA authentication reliably. Channel 36 at 20 MHz with the local recovery service worked on that unit. The public recovery script preserves the device's configured regulatory domain and reads SSIDs from local hostapd configuration. This edited version has not been rerun on hardware. See the [December source release](december-source-release.md).
+
 ## Build outline
 
 Point `KDIR` at the built Cudy 4.19 kernel and `BCM_SRC` at `package/extra/bcm/src` in the Cudy GPL tree. Apply patch 0002 to the GPL pktfwd file and place that patched file beside the Makefile as `bcm_pktfwd.c` for the out-of-tree build. Do not commit the copied vendor file.
